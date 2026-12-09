@@ -4,7 +4,7 @@
 
 一個專門為 WordPress 開發的輕量級外掛，可在發佈文章時自動將中文標題翻譯成英文代稱 (Slug)，為您的網站內容建立乾淨且符合 SEO 的網址結構。
 
-![Version](https://img.shields.io/badge/version-1.3.0-blue) ![WordPress](https://img.shields.io/badge/WordPress-6.0%2B-21759b) ![PHP](https://img.shields.io/badge/PHP-7.4%2B-777bb4) ![License](https://img.shields.io/badge/license-Apache--2.0-green)
+![Version](https://img.shields.io/badge/version-1.3.1-blue) ![WordPress](https://img.shields.io/badge/WordPress-6.0%2B-21759b) ![PHP](https://img.shields.io/badge/PHP-7.4%2B-777bb4) ![License](https://img.shields.io/badge/license-GPL--2.0--or--later-green)
 
 ## 主要功能
 
@@ -46,7 +46,7 @@
 3. 輸入您的 Google Cloud Translation API 金鑰。
 4. 設定最大字元長度限制（預設為 30，系統會自動預留 12 個字元給文章 ID，如 `-123`）。
 5. 點擊「測試 API 連線」按鈕驗證連線是否成功。
-6. 開始撰寫中文標題的文章 — 代稱 (Slug) 將會在您儲存草稿或發佈時自動完成翻譯與生成。
+6. 開始撰寫中文標題的文章，代稱 (Slug) 將會在您儲存草稿或發佈時自動完成翻譯與生成。
 
 ## 常見問題 (FAQ)
 
@@ -81,4 +81,4 @@
 
 ## 授權條款
 
-本專案採用 [Apache-2.0](LICENSE) 授權條款。
+本專案採用 [GPL-2.0 或更新版本](LICENSE) 授權條款。
